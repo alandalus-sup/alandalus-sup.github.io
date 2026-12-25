@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Alam Upload - OAuth</title>
+<style>body{font-family:monospace;max-width:900px;margin:40px auto;padding:0 16px}</style>
+</head>
+<body>
+<h1>Alam Upload - OAuth callback</h1>
+<p>Authorization code:</p>
+<pre id="out" style="font-size:18px;white-space:pre-wrap;word-break:break-all;background:#f4f4f4;padding:12px">none</pre>
+<script>
+var p = new URLSearchParams(window.location.search);
+var c = p.get("code") || "no code in URL";
+document.getElementById("out").textContent = c;
+</script>
+</body>
+</html>
